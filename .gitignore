@@ -1,0 +1,7 @@
+/build/
+/lower/law
+/lower/ends.tsv
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store

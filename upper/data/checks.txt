@@ -1,0 +1,10 @@
+Offset classes checked: 192
+Conditional probability comparisons: 3816
+Upper-tail quadratures: 972 max. absolute discrepancy: 1.4003826310365897e-16
+214 exact residue periods: [32]
+224 exact residue periods: [32]
+244 exact residue periods: [32]
+248 exact residue periods: [32]
+Direct coupled phase evaluations: 71680
+Certified contributing stages at m=338: [166, 167, 168, 169, 170]
+Band 1: 167,168,169,170. Band 2: 166 only, with step 2.

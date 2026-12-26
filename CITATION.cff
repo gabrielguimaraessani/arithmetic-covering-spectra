@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying preprint when using these data, figures or programs."
+title: "Computational supplements for Probability Laws for Arithmetic Covering Spectra of Period-Two Quadratic Irrationals"
+version: "1.0.0"
+type: software
+date-released: "2026-12-26"
+authors:
+  - family-names: "Guimarães"
+    given-names: "Gabriel Magalhães Nunes"
+    orcid: "https://orcid.org/0000-0001-6289-2233"
+license: CC-BY-4.0
+repository-code: "https://github.com/gabrielguimaraessani/arithmetic-covering-spectra"
+keywords:
+  - periodic continued fractions
+  - quadratic irrationals
+  - interval coverings
+  - logarithmic distributions
+  - stochastic order
+  - asymptotic distributions
+preferred-citation:
+  type: unpublished
+  title: "Probability Laws for Arithmetic Covering Spectra of Period-Two Quadratic Irrationals. Support, Phase Geometry and Distinct Asymptotic Regimes"
+  authors:
+    - family-names: "Guimarães"
+      given-names: "Gabriel Magalhães Nunes"
+      orcid: "https://orcid.org/0000-0001-6289-2233"
+  year: 2026
+  version: "1.0.0"
+  notes: "Preprint for independent review, 26 December 2026."

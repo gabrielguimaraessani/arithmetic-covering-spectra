@@ -1,0 +1,14 @@
+m mod 4 = 0   patterns = 2   shared pattern probability = 1/2
+m mod 4 = 1   patterns = 4   shared pattern probability = 1/4
+m mod 4 = 2   patterns = 2   shared pattern probability = 1/2
+m mod 4 = 3   patterns = 4   shared pattern probability = 1/4
+Lower witnesses at x = 5/8, y = 3/4
+214 -> 224   xi = 1233/25   min(beta-D_old) = 2610087/10250000 at q = 20   D_new-beta = 4014913/11750000 at q = 23
+224 -> 244   xi = 4941/100   min(beta-D_old) = 401009621/752000000 at q = 23   D_new-beta = 334990379/496000000 at q = 15
+244 -> 248   xi = 1239/25   min(beta-D_old) = 11733669/11750000 at q = 23   D_new-beta = 1252333/1250000 at q = 17
+K bound: log(sqrt(2545)) / log(49) < 51/50
+214   minimum adjacent C quotient = 238947/232696 > 51/50 (rho 18 to 19)   ratio values = 12   least period = 32
+224   minimum adjacent C quotient = 188993/183144 > 51/50 (rho 18 to 19)   ratio values = 12   least period = 32
+244   minimum adjacent C quotient = 26999/26072 > 51/50 (rho 18 to 19)   ratio values = 12   least period = 32
+248   minimum adjacent C quotient = 296989/286152 > 51/50 (rho 18 to 19)   ratio values = 12   least period = 32
+PASS   3 strict lower comparisons for both parities   128 exact upper coefficients   4 ratio spectra

@@ -1,0 +1,13 @@
+337 214 lower 4 atom 0.24534502907527359 cut CDF 0.6098784320275864 positive stages 48
+337 224 lower 4 atom 0.25220886943304716 cut CDF 0.6099485567689272 positive stages 48
+337 244 lower 5 atom 0.2626622684317385 cut CDF 0.6101532990838675 positive stages 48
+337 248 lower 2 atom 0.28205607017089357 cut CDF 0.6108774939922811 positive stages 48
+338 214 lower 4 atom 0.24558452143460824 cut CDF 0.6095217965440639 positive stages 48
+338 224 lower 4 atom 0.2519868591788094 cut CDF 0.6095512892250795 positive stages 48
+338 244 lower 4 atom 0.26233372339879096 cut CDF 0.6096959504579076 positive stages 48
+338 248 lower 2 atom 0.28142173108468427 cut CDF 0.610330198506981 positive stages 48
+Additive density pieces: 852314
+Max relative endpoint deviation from exact field calculation: 1.084202172485504434e-19
+Max absolute discrepancy in reference atom and CDF at m=338: 2.168404344971008868e-19
+Max absolute discrepancy in upper probabilities: 2.3447261643428122472e-20
+Max absolute stage mass residual in forced-excess region: 2.2816950016662715384e-20

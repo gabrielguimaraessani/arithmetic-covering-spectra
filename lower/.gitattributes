@@ -1,0 +1,5 @@
+# Preserve the checksummed bytes across platforms, including CSV line endings.
+* -text
+*.pdf binary
+*.png binary
+*.gz binary

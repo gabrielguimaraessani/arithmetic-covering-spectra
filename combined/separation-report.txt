@@ -1,0 +1,6 @@
+214   both parities   76 < 10000*(K - log 49) < 102
+224   both parities   76 < 10000*(K - log 49) < 102
+244   both parities   81 < 10000*(K - log 49) < 117
+248   both parities   133 < 10000*(K - log 49) < 185
+Minimum rational margin = 458055/32768 at (19, '244') and (6, '214')
+PASS   47 strict adjacent comparisons   48 distinct limiting ratios
