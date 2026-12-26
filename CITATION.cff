@@ -10,6 +10,15 @@ authors:
     orcid: "https://orcid.org/0000-0001-6289-2233"
 license: CC-BY-4.0
 repository-code: "https://github.com/gabrielguimaraessani/arithmetic-covering-spectra"
+doi: "10.5281/zenodo.25662718"
+url: "https://zenodo.org/records/25662718"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25662718"
+    description: "The DOI of version 1.0.0 on Zenodo."
+  - type: doi
+    value: "10.5281/zenodo.25662717"
+    description: "The concept DOI of the work (all versions)."
 keywords:
   - periodic continued fractions
   - quadratic irrationals
@@ -26,4 +35,6 @@ preferred-citation:
       orcid: "https://orcid.org/0000-0001-6289-2233"
   year: 2026
   version: "1.0.0"
+  doi: "10.5281/zenodo.25662718"
+  url: "https://doi.org/10.5281/zenodo.25662718"
   notes: "Preprint for independent review, 26 December 2026."

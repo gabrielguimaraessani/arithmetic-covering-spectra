@@ -4,6 +4,10 @@
 
 [Gabriel Magalhães Nunes Guimarães](https://orcid.org/0000-0001-6289-2233) · Version 1.0.0 · 26 December 2026 · Preprint for independent review
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25662718.svg)](https://doi.org/10.5281/zenodo.25662718)
+
+**Preprint on Zenodo (v1.0.0):** [10.5281/zenodo.25662718](https://doi.org/10.5281/zenodo.25662718) ([record](https://zenodo.org/records/25662718)); all versions: [10.5281/zenodo.25662717](https://doi.org/10.5281/zenodo.25662717).
+
 [Read the paper](arithmetic-covering-spectra.pdf) · [LaTeX source](arithmetic-covering-spectra.tex) · [Reproduce the work](REPRODUCIBILITY.md) · [Repository](https://github.com/gabrielguimaraessani/arithmetic-covering-spectra)
 
 The manuscript treats six step rules on one two-dimensional torus. The lower and upper masses have different decay rates. After division by the square of the period digit, their ratio has twelve subsequential limits per rule. Across the four distinct laws all 48 constants are separated by rational bounds. The central law tends to the uniform distribution on a logarithmic scale.
@@ -36,6 +40,8 @@ The paper target uses pdfLaTeX with bundled vector figures. The other targets ru
 ## Citation and provenance
 
 Use [CITATION.cff](CITATION.cff) or [CITATION.bib](CITATION.bib). The two foundational articles are cited in the paper. The [integrity manifest](SHA256SUMS) covers the paper, source, checks and both computational supplements.
+
+**Zenodo:** [record 25662718](https://zenodo.org/records/25662718) · Version DOI: [10.5281/zenodo.25662718](https://doi.org/10.5281/zenodo.25662718) · Concept DOI (all versions): [10.5281/zenodo.25662717](https://doi.org/10.5281/zenodo.25662717)
 
 ## License
 
